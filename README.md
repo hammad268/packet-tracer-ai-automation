@@ -75,13 +75,6 @@ For each project, include:
 - A test table showing PASS, FAIL, PARTIAL, or NOT TESTED.
 - Known limitations and the Packet Tracer/Hermes versions used.
 
-## Security
-
-Before publishing:
-- Remove passwords, API keys, tokens, and private MCP settings.
-- Review device configurations for reusable credentials.
-- Remove personal information and local file paths.
-- Check that you have permission to redistribute any included lab PDFs, diagrams, or other materials.
 
 ## Author
 
