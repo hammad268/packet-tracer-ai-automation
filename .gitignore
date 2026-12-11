@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secrets*
+config.local.*
+hermes.local.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.envrc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
